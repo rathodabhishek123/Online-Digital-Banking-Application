@@ -1,0 +1,42 @@
+@keyframes dbShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes dbFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes dbOrbPulse {
+  0%,
+  100% {
+    transform: scale(1) translate(0, 0);
+    opacity: 0.48;
+  }
+  50% {
+    transform: scale(1.12) translate(14px, -12px);
+    opacity: 0.72;
+  }
+}
+
+.db-float-slow {
+  animation: dbFloat 5.5s ease-in-out infinite;
+}
+
+.db-orb-animate {
+  animation: dbOrbPulse 8s ease-in-out infinite;
+}
+
+.db-perspective {
+  perspective: 1100px;
+}

@@ -1,0 +1,22 @@
+# Frontend
+OnlineBankSystemFrontend/node_modules/
+OnlineBankSystemFrontend/dist/
+
+# Backend
+OnlineBankSystemBackend/target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
